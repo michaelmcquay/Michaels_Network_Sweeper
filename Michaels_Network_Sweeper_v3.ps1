@@ -154,7 +154,6 @@ if ($result.ToLower() -eq "y") { $export_output = $true }
 # - Export to File
 if ($export_output)
 {
-    Write-Host "Exporting"
     $endpoints | Out-File -Filepath "./Michaels_Network_Sweeper_Log.txt"
 }
 
